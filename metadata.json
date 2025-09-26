@@ -1,0 +1,5 @@
+{
+  "name": "Cuong Vip tạo ảnh đồng nhất nhân vật",
+  "description": "An application for creating consistent cartoon character images using AI. Users can upload reference characters and a background, then describe a scene to generate new images.",
+  "requestFramePermissions": []
+}
